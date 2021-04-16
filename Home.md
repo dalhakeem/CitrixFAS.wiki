@@ -1,9 +1,9 @@
-Welcome to the CitrixFAS wiki!
+Welcome to the Citrix FAS wiki!
 # CitrixFAS
 
 The Federated Authentication Service (FAS) is a Citrix component that integrates with your Active Directory certificate authority (CA), allowing users to be seamlessly authenticated within a Citrix environment. This document describes various authentication architectures that may be appropriate for your deployment.
 
-When enabled, the FAS delegates user authentication decisions to trusted StoreFront servers. StoreFront has a comprehensive set of built-in authentication options built around modern web technologies and is easily extensible using the StoreFront SDK or third-party IIS plugins. The basic design goal is that any authentication technology that can authenticate a user to a web site can now be used to log in to a Citrix XenApp or XenDesktop deployment.
+When enabled, the FAS delegates user authentication decisions to trusted StoreFront servers. StoreFront has a comprehensive set of built-in authentication options built around modern web technologies and is easily extensible using the StoreFront SDK or third-party IIS plugins. The basic design goal is that any authentication technology that can authenticate a user to a website can now be used to log in to a Citrix XenApp or XenDesktop deployment.
 
 This document covers some examples of top-level deployment architectures, in increasing complexity.
 
@@ -108,7 +108,7 @@ Related information:
 
 Keys can be stored in a Hardware Security Module (HSM) or built-in Trusted Platform Module (TPM).
 NetScaler Gateway deployment
-The NetScaler deployment is similar to the internal deployment but adds Citrix NetScaler Gateway paired with StoreFront, moving the primary point of authentication to NetScaler itself. Citrix NetScaler includes sophisticated authentication and authorization options that can be used to secure remote access to a company’s web sites.
+The NetScaler deployment is similar to the internal deployment but adds Citrix NetScaler Gateway paired with StoreFront, moving the primary point of authentication to NetScaler itself. Citrix NetScaler includes sophisticated authentication and authorization options that can be used to secure remote access to a company’s websites.
 
 This deployment can be used to avoid multiple PIN prompts that occur when authenticating first to NetScaler and then logging in to a user session. It also allows the use of advanced NetScaler authentication technologies without additionally requiring AD passwords or smart cards.
 
